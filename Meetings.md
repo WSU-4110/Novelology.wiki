@@ -1,4 +1,4 @@
-# Meetings
+# Group Meetings
 
 ## Online Meeting 1/28/2024
 ### Participants:
