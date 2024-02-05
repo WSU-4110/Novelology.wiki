@@ -27,6 +27,6 @@
 ### Participants
 - Rishitha
 - Mutahhara
-- Victor
+- Victor (Online)
 - Nathan
-- Jad (Online)
+- Jad 
