@@ -1,3 +1,3 @@
-# Meetings
+# Planning Meetings
 - 
 - 
