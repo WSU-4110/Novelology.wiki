@@ -22,6 +22,10 @@ Meetings every Monday, Tuesday, and Friday.
 ### Jad
 - FR6: Author Profile Page
 - FR7: Reader Profile Page
+
+### Victor
+- FR2: User Login
+- FR11: Home Page
 - FR28: Feed Page
 - FR22: User Onboarding
 
