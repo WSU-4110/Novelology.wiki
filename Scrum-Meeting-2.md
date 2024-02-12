@@ -1,4 +1,4 @@
-# 02/12/2024 - Friday - 1 hour
+# 02/12/2024 - Monday - 1 hour
 ## What did you do yesterday?
 #### Nathan
 > Initial Onboarding page, modified sign-in, updated profile settings and set up private routing.
