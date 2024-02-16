@@ -10,6 +10,7 @@
 > Scrum Meetings
 - [Scrum Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Scrum-Meeting-1)
 - [Scrum Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Scrum-Meeting-2)
+- [Scrum Meeting 3](https://github.com/WSU-4110/Novelology/wiki/Scrum-Meeting-3)
 > Other Meetings
 - [Usecase Assignment Discussion](https://github.com/WSU-4110/Novelology/wiki/Assignment-03-discussion-meeting)
 # Sprint 2
