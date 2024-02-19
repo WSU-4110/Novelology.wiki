@@ -1,30 +1,24 @@
-# 02/12/2024 - Friday - 40 minutes
+# 02/16/2024 - Friday - 40 minutes
 ## What did you do yesterday?
 #### Nathan
-> Initial Onboarding page, modified sign-in, updated profile settings and set up private routing.
-#### Jad
-> Worked on designs: registration, deletion, password reset pages.
+*  Worked on the onboarding page, and finished the feed page display and its specifics. Tested and fixed bugs.
 #### Mutahhara
-> Finished the web page logo. Designed homepage for users.
+* Worked on the user login and registration designs.
 #### Rishitha
-> Worked on Book Search and integrated the API with the project.
+* Worked on building customized book searches and basic author verification.
 
 ## What will you do today?
 #### Nathan
-> Work with Victor on the Feed Page and bug Fixes.
-#### Jad
-> Will work on other designs and Author profile page and Reader profile page
+* Will fix the bugs with his FRs and work on performance.
 #### Mutahhara
-> Will work on the artist's main page and reviewer's main page.
+* Will work on the front-end design of other pages and profile pages.
 #### Rishitha
-> Improvise the book search and start working on author verification.
+* Work on full-fledged author verification system and front-end for onboarding page.
 
 ## Is anything in your Way?
 #### Nathan
-> Bug: Google account deletion isn't working.
-#### Jad
-> Nothing. 
+* No issues.
 #### Mutahhara
-> Nothing.
+* Issue with running code as missing packages. Solved in the meeting.
 #### Rishitha
-> Nothing.
+* No issues.
