@@ -1,8 +1,7 @@
 # Planning Meetings
 - [Sprint 1 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-Planning-Meeting-1)
 - [Sprint 1 Planning Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-Planning-Meeting-2)
-- [Sprint 1 Planning Meeting 3]()
-Meetings every Monday, Tuesday, and Friday.
+> Meetings every Monday, Tuesday, and Friday.
 ## User Stories
 1. As a book reader, I want to be able to register and make an account with this application to engage with others.
    * FR1: Website Registration
