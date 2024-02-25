@@ -1,5 +1,5 @@
 # 02/24/2024 - Friday - 50 minutes
-**Participants: ** Rishitha, Nathan, Victor, Mutahhara, Jad
+**Participants:** Rishitha, Nathan, Victor, Mutahhara, Jad
 ## What went well?
 * The backend code was well-designed and worked properly.
 * Had a good amount of meetings.
