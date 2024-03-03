@@ -29,4 +29,5 @@
 - FR30: Author Q&A Page
 
 > Rishitha, Mutahhara, and Jad will work on the web pages and styling.
+> All team members will work on refining the Sprint 1 FRs.
 
