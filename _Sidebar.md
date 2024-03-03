@@ -16,8 +16,10 @@
 > Other Meetings
 - [Usecase Assignment Discussion](https://github.com/WSU-4110/Novelology/wiki/Assignment-03-discussion-meeting)
 # Sprint 2
-[Sprint 2 Plan]
+[Sprint 2 Plan] (https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Plan)
 > Meetings
+- [Sprint 2 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-1)
+- [Sprint 2 Planning Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-2)
 > Scrum Meetings
 > Sprint Retrospective
 # Sprint 3
