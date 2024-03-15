@@ -30,6 +30,6 @@
 #### Mutahhara
 * Issue with formatting the design from Figma to Tailwind.
 #### Rishitha
-* Issues with implementing delete profile picture, rolesSelection issue in onboarding page. (Nathan helped and solved in the meeting.)
+* Issues with implementing delete profile picture, rolesSelection issue in onboarding page. (Nathan helped during meeting.)
 * Can't view user profiles -user data not found error.
 * Help with firebase.
