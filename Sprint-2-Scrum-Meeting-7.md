@@ -11,6 +11,7 @@
 * Made the Sidebar component. 
 * Wrapped up book list creation and editing.
 * Finished Book Rating on user's end.
+* Fixed Author Verification page to show accurate results.
 #### Victor
 * Pull request created for book recommendations, feedpost creation front-end, save posts.
 * Working on Q&A pages with mutahhara.
