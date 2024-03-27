@@ -1,1 +1,5 @@
-26 Feb 2024
+## In person Meeting 02/26/2024
+### Participants
+- Rishitha
+- Mutahhara
+- Nathan
