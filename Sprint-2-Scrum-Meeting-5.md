@@ -20,6 +20,8 @@
 * Will work on book lists FR.
 #### Victor
 * Will push book recommendations to develop branch. Work on Q&A pages.
+#### Jad
+* Will work on fixing issues with registration page.
 
 ## Is anything in your Way?
 #### Nathan
