@@ -1,4 +1,4 @@
-# 03/18/2024 - Monday - 40 minutes
+# 03/18/2024 & 03/19/2024 - Monday & Tuesday - 40 minutes
 ## What did you do yesterday?
 #### Nathan
 * Added account visibility and display notifications for account visibility.
