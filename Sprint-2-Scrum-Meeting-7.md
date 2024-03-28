@@ -44,4 +44,4 @@
 #### Victor
 * No issues.
 #### Jad
-* No issues.
+* Issue with registration connecting to the backend. Wrong route connection. Fixed in the meeting.
