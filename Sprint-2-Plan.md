@@ -1,6 +1,5 @@
 # Planning Meetings
-- [Sprint 2 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-1)
-- [Sprint 2 Planning Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-2)
+- [Sprint 2 Planning Meeting](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-1)
 > Meetings every Monday, Tuesday, and Friday.
 ## User Stories
 
