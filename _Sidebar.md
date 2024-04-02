@@ -29,6 +29,7 @@
 - [Scrum Meeting 6](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Scrum-Meeting-6)
 - [Scrum Meeting 7](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Scrum-Meeting-7)
 > Sprint Retrospective
+- [Sprint 2 Retrospective](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Retrospective)
 # Sprint 3
 [Sprint 3 Plan]
 > Meetings
