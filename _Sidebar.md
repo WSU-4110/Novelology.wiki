@@ -18,8 +18,7 @@
 
 [Sprint 2 Plan](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Plan)
 > Meetings
-- [Sprint 2 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-1)
-- [Sprint 2 Planning Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-2)
+- [Sprint 2 Planning Meeting](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Planning-Meeting-1)
 > Scrum Meetings
 - [Scrum Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Scrum-Meeting-1)
 - [Scrum Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Scrum-Meeting-2)
@@ -30,6 +29,8 @@
 - [Scrum Meeting 7](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Scrum-Meeting-7)
 > Sprint Retrospective
 - [Sprint 2 Retrospective](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Retrospective)
+> Others
+- [General Meeting]
 # Sprint 3
 [Sprint 3 Plan](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Plan)
 > Meetings
