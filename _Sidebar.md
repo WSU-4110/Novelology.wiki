@@ -31,7 +31,7 @@
 > Sprint Retrospective
 - [Sprint 2 Retrospective](https://github.com/WSU-4110/Novelology/wiki/Sprint-2-Retrospective)
 # Sprint 3
-[Sprint 3 Plan]
+[Sprint 3 Plan](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Plan)
 > Meetings
 > Scrum Meetings
 > Sprint Retrospective
