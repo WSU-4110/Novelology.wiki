@@ -5,5 +5,5 @@
 - Rishitha
 
 ## Meeting notes:
-> Rishitha created an excel sheet for Sprint 3 tracking and shared it with all group members.
+> Rishitha created an excel sheet for Sprint 3 tracking & remaining FRs and shared it with all group members.
 > Rishitha and Mutahhara decided on the FRs they want to work on.
