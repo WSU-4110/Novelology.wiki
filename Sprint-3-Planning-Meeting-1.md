@@ -1,4 +1,4 @@
-# Sprint 3 Planning Meeting 1 - Friday- 03/29/2024 - 30 minutes
+# Online Meeting - Friday- 03/29/2024 - 30 minutes
 
 ## Participants:
 - Mutahhara
