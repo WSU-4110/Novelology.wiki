@@ -34,6 +34,7 @@
 # Sprint 3
 [Sprint 3 Plan](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Plan)
 > Meetings
-[Sprint 3 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Planning-Meeting-1)
+- [Sprint 3 Planning Meeting 1](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Planning-Meeting-1)
+- [Sprint 3 Planning Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Planning-Meeting-2)
 > Scrum Meetings
 > Sprint Retrospective
