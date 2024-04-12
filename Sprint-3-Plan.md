@@ -6,11 +6,14 @@
 ## Plan:
 ### Rishitha:
 - FR17: Book Stack Privacy Settings.
+- FR14: Book purchase links.
 ### Nathan:
 - FR23: Content Moderation
 - FR24: Notifications & Email Alerts.
+- NFR7: Accessibility
 ### Mutahhara:
 - FR14: Book purchase links.
+- NFR1: Compatibility & Responsiveness.
 ### Jad:
 - FR26: Account Deactivation.
 ### Victor:
