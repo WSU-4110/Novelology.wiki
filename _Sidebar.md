@@ -41,3 +41,4 @@
 - [Scrum Meeting 2](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Scrum-Meeting-2)
 - [Scrum Meeting 3](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Scrum-Meeting-3)
 > Sprint Retrospective
+- [Sprint 3 Retrospective](https://github.com/WSU-4110/Novelology/wiki/Sprint-3-Retrospective)
